@@ -216,7 +216,7 @@ with tab_charts:
     w = test[(test["target_time"] >= pd.Timestamp(start)) &
              (test["target_time"] < pd.Timestamp(start) + pd.Timedelta(days=ndays))]
     fig = go.Figure()
-    fig.add_scatter(x=w["target_time"], y=w["y_true"], name="Actual", line=dict(color="#222222", width=3))
+    fig.add_scatter(x=w["target_time"], y=w["y_true"], name="Actual", line=dict(color="#d62728", width=3))
     fig.add_scatter(x=w["target_time"], y=w["model"], name="Model", line=dict(color=BLUE, width=2))
     fig.add_scatter(x=w["target_time"], y=w["persistence"], name="Persistence", line=dict(color=ORANGE, width=1.5, dash="dot"))
     fig.add_scatter(x=w["target_time"], y=w["yesterday"], name="Same time yesterday", line=dict(color=GREEN, width=1.5, dash="dash"))
